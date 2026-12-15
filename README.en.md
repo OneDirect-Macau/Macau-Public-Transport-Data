@@ -215,4 +215,4 @@ Copyright 2026 OneDirect contributors.
 
 ---
 
-<p align="center"><a href="#">Back to top</a></p>
+<p align="center"><a href="#">⬆️ Back to top</a> · Made with 💚 by Macauers </p>
