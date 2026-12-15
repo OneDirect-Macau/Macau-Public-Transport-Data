@@ -293,8 +293,5 @@ Copyright 2026 OneDirect contributors.
 
 ---
 
-<p align="center">由澳門市民用💚製作</p>
+<p align="center"><a href="#">Back to top</a> · 由澳門市民用💚製作 </p> 
 
----
-
-<p align="center"><a href="#">Back to top</a></p>
