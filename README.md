@@ -293,5 +293,5 @@ Copyright 2026 OneDirect contributors.
 
 ---
 
-<p align="center"><a href="#">⬆️返回最頂</a> · 由澳門市民用💚製作 </p> 
+<p align="center"><a href="#">⬆️返回最頂</a> · 由澳門人用💚製作 </p> 
 
