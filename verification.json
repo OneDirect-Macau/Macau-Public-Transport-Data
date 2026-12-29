@@ -13,7 +13,7 @@
     "busGeometryPairs": 112,
     "lrtTimetableRows": 14220,
     "lrtTimetableStations": 15,
-    "sensitiveFilesScanned": 80
+    "sensitiveFilesScanned": 84
   },
   "counts": {
     "busRoutes": 91,
@@ -30,7 +30,7 @@
     "lrtTimetableStationFiles": 15
   },
   "sensitiveScan": {
-    "filesScanned": 80,
+    "filesScanned": 84,
     "activeSecretPatterns": [
       "email address",
       "web URL",
